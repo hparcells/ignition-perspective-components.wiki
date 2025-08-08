@@ -1,1 +1,1 @@
-Welcome to the ignition-perspective-components wiki!
+This GitHub wiki serves as the documentation for this Ignition Module.
