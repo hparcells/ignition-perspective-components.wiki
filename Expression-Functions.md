@@ -8,12 +8,12 @@
 | Integer | `count` | Provided quantity. Pluralizes if not equal to `1`. |
 
 ```
-pluralize("post")               // returns "posts"
-pluralize("octopus")            // returns "octopi"
-pluralize("sheep")              // returns "sheep"
-pluralize("words")              // returns "words"
-pluralize("the blue mailman")   // returns "the blue mailmen"
-pluralize("CamelOctopus")       // returns "CamelOctopi"
+pluralize("post", 2)               // returns "posts"
+pluralize("octopus", 2)            // returns "octopi"
+pluralize("sheep", 2)              // returns "sheep"
+pluralize("words", 2)              // returns "words"
+pluralize("the blue mailman", 2)   // returns "the blue mailmen"
+pluralize("CamelOctopus", 2)       // returns "CamelOctopi"
 ```
 
 ## `singularize(string)`
